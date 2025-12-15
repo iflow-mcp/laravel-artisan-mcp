@@ -155,6 +155,9 @@ def list_available_artisan_commands() -> str:
         f"- {cmd}" for cmd in config["whitelisted_commands"]
     )
 
+def main():
+    mcp.run()
+
 # Run the server if this script is executed directly
 if __name__ == "__main__":
-    mcp.run()
+    main()
